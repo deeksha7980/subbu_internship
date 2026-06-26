@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d1117" />
+    <title>Office Countdown</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <section class="welcome-screen" id="welcomeScreen" aria-label="Welcome">
+      <h1>Welcome</h1>
+    </section>
+
+    <main class="app-shell" id="appShell" aria-live="polite">
+      <section class="cards" aria-label="Office countdown timers">
+        <article class="timer-card" style="--delay: 0ms">
+          <div class="card-shine"></div>
+          <h2>Internship Remaining</h2>
+          <div class="time-grid compact" id="internshipRemaining">
+            <div class="time-unit">
+              <span class="value" data-unit="days">--</span>
+              <span class="label">Working Days</span>
+            </div>
+            <div class="time-unit">
+              <span class="value" data-unit="hours">--</span>
+              <span class="label">Hours</span>
+            </div>
+            <div class="time-unit">
+              <span class="value" data-unit="minutes">--</span>
+              <span class="label">Minutes</span>
+            </div>
+            <div class="time-unit">
+              <span class="value" data-unit="seconds">--</span>
+              <span class="label">Seconds</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timer-card" style="--delay: 120ms">
+          <div class="card-shine"></div>
+          <h2>Today's Office Remaining</h2>
+          <div class="today-status" id="todayStatus" hidden>Office Closed</div>
+          <div class="time-grid today" id="todayRemaining">
+            <div class="time-unit">
+              <span class="value" data-unit="hours">--</span>
+              <span class="label">Hours</span>
+            </div>
+            <div class="time-unit">
+              <span class="value" data-unit="minutes">--</span>
+              <span class="label">Minutes</span>
+            </div>
+            <div class="time-unit">
+              <span class="value" data-unit="seconds">--</span>
+              <span class="label">Seconds</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timer-card" style="--delay: 240ms">
+          <div class="card-shine"></div>
+          <h2>Until July 10</h2>
+          <div class="time-grid compact" id="normalCountdown">
+            <div class="time-unit">
+              <span class="value" data-unit="days">--</span>
+              <span class="label">Days</span>
+            </div>
+            <div class="time-unit">
+              <span class="value" data-unit="hours">--</span>
+              <span class="label">Hours</span>
+            </div>
+            <div class="time-unit">
+              <span class="value" data-unit="minutes">--</span>
+              <span class="label">Minutes</span>
+            </div>
+            <div class="time-unit">
+              <span class="value" data-unit="seconds">--</span>
+              <span class="label">Seconds</span>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
